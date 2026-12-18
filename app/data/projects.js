@@ -1,5 +1,14 @@
 export const projects = [
   {
+    title: `Eastbound Trans`,
+    description: `A freelance project. Eastbound Trans is a company profile website for a chauffeur-driven car rental business serving Malang and Surabaya, with a full catalog of its travel units. It features a filterable unit catalog (microbus, family car, city car) with detail pages and photo galleries, service and tour package pages, an animated hero, FAQ, and a booking form that composes the order into a WhatsApp message. Built as a statically generated site with SEO optimization.`,
+    folder: '/projects/eastbound/',
+    image: ['1.gif', '2.webp', '3.webp', '4.webp'],
+    language: "Nuxt, Vue, TypeScript, Tailwind CSS, Nuxt SEO, Valibot",
+    tags: ["Freelance"],
+    link: "https://ebtrans.id/"
+  },
+  {
     title: `KomoDice`,
     description: `A personal project. KomoDice is a Roll20-style Virtual Tabletop for playing Dungeons & Dragons multiplayer in real time. It provides a server-authoritative shared table for 1 DM and 2-8 players — grid-based battle maps with pan/zoom, draggable tokens, fog of war, dice roller, initiative tracker, and chat — plus a creature-centric character system with SRD 5e-driven autofill for species, classes, spells, feats, and equipment.`,
     folder: '/projects/vtt/',
